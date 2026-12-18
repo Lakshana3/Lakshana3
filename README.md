@@ -22,7 +22,7 @@ I design transistor-level circuits from hand analysis first, then check every nu
 |---|---|
 | APB protocol verification in UVM | M.E. project (previously completed); source files reconstructed, new simulator regression pending. |
 | FIFO design and verification using UVM | M.E. project: parameterized FIFO, full/empty/overflow cases, randomized sequences, scoreboard and functional coverage. |
-| UART design and verification using UVM | M.E. project: UART design and UVM verification; public source evidence pending. |
+| UART design and verification using UVM | M.E. project: UART transmitter and receiver RTL design and UVM verification; public source evidence pending. |
 | [Sparse CNN accelerator (M.E. thesis)](https://github.com/Lakshana3/Sparse-CNN-Accelerator) | Radix-4 Booth MAC with sparsity gating, RTL to GDSII in OpenLane2/SKY130; see repository. ICCSP 2025 paper. |
 | [Physical design with OpenLANE](https://github.com/Lakshana3/Advanced-Physical-Design-using-OpenLANE-Sky130) | Custom inverter cell from Magic layout to LEF, integrated into an RTL-to-GDSII flow (VSD workshop) |
 | [RTL design in Verilog (SKY130)](https://github.com/Lakshana3/RTL-Design-using-Verilog-with-SKY130-Technology) | Synthesis, GLS and optimisation labs (VSD workshop) |
