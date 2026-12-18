@@ -8,6 +8,16 @@ I design transistor-level circuits from hand analysis first, then check every nu
 
 ---
 
+## Featured VLSI projects
+
+| Project | Focus |
+|---|---|
+| [**Sparse CNN accelerator — M.E. final-year project**](https://github.com/Lakshana3/Sparse-CNN-Accelerator) | Sparsity-aware Radix-4 Booth MAC, RTL-to-GDSII in OpenLane2/SKY130. |
+| [**Tcl scripting for VLSI automation**](https://github.com/Lakshana3/tcl-scripting-vlsi-automation) | Tcl-driven synthesis and timing input generation using Yosys and OpenTimer. |
+| **FPGA implementation of a low-power CNN accelerator** (private repository) | FPGA design and implementation using Vivado; repository under review for public release. |
+| [**Semiconductor packaging**](https://github.com/Lakshana3/Semiconductor_Packaging) | Flip-chip BGA thermal simulation using ANSYS Icepak. |
+| **RISC-V MYTH workshop** (private repository) | TL-Verilog pipelined RISC-V core; repository under review for public release. |
+
 ## Analog design work
 
 | Project | What it shows | Tools |
@@ -21,14 +31,11 @@ I design transistor-level circuits from hand analysis first, then check every nu
 | Project | Summary |
 |---|---|
 | APB protocol verification in UVM | M.E. project (previously completed); source files reconstructed, new simulator regression pending. |
-| FIFO design and verification using UVM | M.E. project: parameterized FIFO, full/empty/overflow cases, randomized sequences, scoreboard and functional coverage. |
-| UART design and verification using UVM | M.E. project: UART transmitter and receiver RTL design and UVM verification; public source evidence pending. |
+| FIFO design and verification using UVM | M.E. project: parameterized FIFO; reconstructed RTL and UVM testbench in private repo, fresh simulation pending. |
+| UART design and verification using UVM | M.E. project: UART transmitter and receiver RTL and UVM testbench reconstructed in private repo; fresh simulation pending. |
 | [UART Rockers group project](https://github.com/UART-Rockers/UART-Design-and-Verification) | Separate collaborative learning project on UART design and verification; not the M.E. coursework repository. |
-| [Sparse CNN accelerator (M.E. thesis)](https://github.com/Lakshana3/Sparse-CNN-Accelerator) | Radix-4 Booth MAC with sparsity gating, RTL to GDSII in OpenLane2/SKY130; see repository. ICCSP 2025 paper. |
 | [Physical design with OpenLANE](https://github.com/Lakshana3/Advanced-Physical-Design-using-OpenLANE-Sky130) | Custom inverter cell from Magic layout to LEF, integrated into an RTL-to-GDSII flow (VSD workshop) |
 | [RTL design in Verilog (SKY130)](https://github.com/Lakshana3/RTL-Design-using-Verilog-with-SKY130-Technology) | Synthesis, GLS and optimisation labs (VSD workshop) |
-| [TCL for VLSI automation](https://github.com/Lakshana3/tcl-scripting-vlsi-automation) | TCL scripts that turn a design CSV into synthesis and timing inputs (VSD workshop) |
-| [Semiconductor packaging](https://github.com/Lakshana3/Semiconductor_Packaging) | ANSYS Icepak thermal simulation of a flip-chip BGA (VSD-IAT workshop) |
 
 ## Tools
 
@@ -36,6 +43,3 @@ I design transistor-level circuits from hand analysis first, then check every nu
 **Scripting:** Python · TCL
 **Digital:** Verilog · SystemVerilog/UVM · OpenLane2 · Vivado
 
-## Publication
-
-Lakshana R and M. Malathi, "Design and Analysis of a Radix-4 Booth Multiplier with Approximate Computing and Sparsity Adaptation for Convolutional Neural Network Acceleration," 11th ICCSP, 2025.
