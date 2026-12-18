@@ -16,7 +16,7 @@ I design transistor-level circuits from hand analysis first, then check every nu
 | [**Tcl scripting for VLSI automation**](https://github.com/Lakshana3/tcl-scripting-vlsi-automation) | Tcl-driven synthesis and timing input generation using Yosys and OpenTimer. |
 | **FPGA implementation of a low-power CNN accelerator** (private repository) | FPGA design and implementation using Vivado; repository under review for public release. |
 | [**Semiconductor packaging**](https://github.com/Lakshana3/Semiconductor_Packaging) | Flip-chip BGA thermal simulation using ANSYS Icepak. |
-| **RISC-V MYTH workshop** (private repository) | TL-Verilog pipelined RISC-V core; repository under review for public release. |
+| [**RISC-V MYTH workshop**](https://github.com/Lakshana3/RISC-V-MYTH-Workshop-Portfolio) | Completed workshop assignments: TL-Verilog calculator, pipelined RISC-V core and Makerchip diagrams/waveforms. |
 
 ## Analog design work
 
