@@ -4,7 +4,7 @@
 
 I design transistor-level circuits from hand analysis first, then check every number in SPICE. My recent work compares long-channel (Level 1) and TSMC 180 nm BSIM3 behaviour in common-source amplifiers, with selected hand calculations compared against LTspice results.
 
-[LinkedIn](https://linkedin.com/in/rlakshana) · [Portfolio](https://lakshana3.github.io/)
+[LinkedIn](https://linkedin.com/in/rlakshana) · [Portfolio](https://lakshana3.github.io/) · [Resume (PDF)](https://lakshana3.github.io/Lakshana_Ramalingam_Public_VLSI_CV.pdf)
 
 ---
 
