@@ -12,7 +12,7 @@ I design transistor-level circuits from hand analysis first, then check selected
 
 | Project | Focus |
 |---|---|
-| [**Sparse CNN accelerator — M.E. final-year project**](https://github.com/Lakshana3/Sparse-CNN-Accelerator) | Academic Radix-4 Booth MAC and OpenLane2/SKY130 implementation; functional corrections and revalidation underway. Historical PPA is not sign-off evidence. |
+| [**Sparse CNN accelerator — M.E. final-year project**](https://github.com/Lakshana3/Sparse-CNN-Accelerator) | Academic Radix-4 Booth MAC and OpenLane2/SKY130 implementation; separate corrected RTL passed 65,536 exhaustive Booth products and 18,592 output checks. Historical PPA is not sign-off evidence. |
 | [**Tcl scripting for VLSI automation**](https://github.com/Lakshana3/tcl-scripting-vlsi-automation) | Tcl-driven synthesis and timing input generation using Yosys and OpenTimer. |
 | **FPGA implementation of a low-power CNN accelerator** (private repository) | Academic FPGA implementation using Vivado; functional corrections and revalidation pending. |
 | [**Semiconductor packaging**](https://github.com/Lakshana3/Semiconductor_Packaging) | Flip-chip BGA thermal simulation using ANSYS Icepak. |
