@@ -14,7 +14,7 @@ I design transistor-level circuits from hand analysis first, then check selected
 |---|---|
 | [**Sparse CNN accelerator — M.E. final-year project**](https://github.com/Lakshana3/Sparse-CNN-Accelerator) | Academic Radix-4 Booth MAC and OpenLane2/SKY130 implementation; separate corrected RTL passed 65,536 exhaustive Booth products and 18,592 output checks. Historical PPA is not sign-off evidence. |
 | [**Tcl scripting for VLSI automation**](https://github.com/Lakshana3/tcl-scripting-vlsi-automation) | Tcl-driven synthesis and timing input generation using Yosys and OpenTimer. |
-| **FPGA implementation of a low-power CNN accelerator** (private repository) | Academic FPGA implementation using Vivado; functional corrections and revalidation pending. |
+| **FPGA implementation of a low-power CNN accelerator** (private repository) | Academic FPGA implementation using Vivado; separately corrected RTL reference passed 33,024 block checks. Vivado reimplementation pending. |
 | [**Semiconductor packaging**](https://github.com/Lakshana3/Semiconductor_Packaging) | Flip-chip BGA thermal simulation using ANSYS Icepak. |
 | [**RISC-V MYTH workshop**](https://github.com/Lakshana3/RISC-V-MYTH-Workshop-Portfolio) | Completed workshop assignments: TL-Verilog calculator, pipelined RISC-V core and Makerchip diagrams/waveforms. |
 
