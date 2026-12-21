@@ -12,9 +12,9 @@ I design transistor-level circuits from hand analysis first, then check selected
 
 | Project | Focus |
 |---|---|
-| [**Sparse CNN accelerator — M.E. final-year project**](https://github.com/Lakshana3/Sparse-CNN-Accelerator) | Academic Radix-4 Booth MAC and OpenLane2/SKY130 implementation; separate corrected RTL passed 65,536 exhaustive Booth products and 18,592 output checks. Historical PPA is not sign-off evidence. |
+| [**Sparse CNN accelerator — M.E. final-year project**](https://github.com/Lakshana3/Sparse-CNN-Accelerator) | Academic Radix-4 Booth MAC and OpenLane2/SKY130 implementation; separate corrected RTL passed 65,536 exhaustive Booth products and 18,592 output checks. Full-array generic synthesis passed for 16 engines and 128 blocks; corrected physical sign-off pending. |
 | [**Tcl scripting for VLSI automation**](https://github.com/Lakshana3/tcl-scripting-vlsi-automation) | Tcl-driven synthesis and timing input generation using Yosys and OpenTimer. |
-| **FPGA implementation of a low-power CNN accelerator** (private repository) | Academic FPGA implementation using Vivado; separately corrected RTL reference passed 33,024 block checks. Vivado reimplementation pending. |
+| **FPGA implementation of a low-power CNN accelerator** | Academic FPGA implementation using Vivado; separately corrected RTL reference passed 33,024 block checks. Vivado reimplementation pending. |
 | [**Semiconductor packaging**](https://github.com/Lakshana3/Semiconductor_Packaging) | Flip-chip BGA thermal simulation using ANSYS Icepak. |
 | [**RISC-V MYTH workshop**](https://github.com/Lakshana3/RISC-V-MYTH-Workshop-Portfolio) | Completed workshop assignments: TL-Verilog calculator, pipelined RISC-V core and Makerchip diagrams/waveforms. |
 
@@ -22,7 +22,7 @@ I design transistor-level circuits from hand analysis first, then check selected
 
 | Project | What it shows | Tools |
 |---|---|---|
-| **CS amplifier load study (private coursework)** | Resistive, diode-connected and current-mirror loads in Level 1 and TSMC 180 nm BSIM3: gain, bandwidth, GBW, output swing and THD, using hand analysis and LTspice comparisons; evidence currently private | LTspice, BSIM3 |
+| **CS amplifier load study** | Resistive, diode-connected and current-mirror loads in Level 1 and TSMC 180 nm BSIM3: gain, bandwidth, GBW, output swing and THD, using hand analysis and LTspice comparisons; Level 1 AC cross-checked in ngspice (19 December 2026) | LTspice, BSIM3 |
 | [**Bandgap voltage reference (SKY130)**](https://github.com/Lakshana3/BGR-design-using-Sky130) | In progress: planned BJT bandgap with PTAT/CTAT branches, self-biased current mirror and startup; original simulations and layout pending | ngspice, Magic, Netgen |
 | [**Direct-conversion RF transceiver spec**](https://github.com/Lakshana3/vsdRFtxRx) | Block-level spec and receive link budget for a 20 MHz LTE signal at 2.4 GHz | System-level analysis |
 
@@ -30,12 +30,14 @@ I design transistor-level circuits from hand analysis first, then check selected
 
 | Project | Summary |
 |---|---|
-| APB protocol verification in UVM | M.E. project (previously completed); AI-assisted reconstruction; class-based UVM regression passed (318 transactions, zero UVM errors/fatals, seed 42); private evidence. |
-| FIFO design and verification using UVM | M.E. project: parameterized FIFO; reconstructed RTL and UVM testbench; class-based UVM regression passed (1,034 checks, zero UVM errors/fatals, seed 42); private evidence. |
-| UART design and verification using UVM | M.E. project: UART transmitter and receiver RTL and UVM testbench reconstructed; class-based UVM regression passed (310 TX, 304 RX, one framing-error test, zero UVM errors/fatals, seed 42); private evidence. |
+| APB protocol verification in UVM | M.E. coursework (March 2024); later APB4 implementation tests reads/writes, byte strobes, wait states and errors. December 2026 class-based UVM regression: 318 transactions, zero UVM errors/fatals. |
+| FIFO design and verification using UVM | M.E. coursework (June 2024); parameterized FIFO with queue scoreboard and boundary testing. December 2026: 1,034 UVM scoreboard checks; separate RTL corner regression passed 25,205 operations. |
+| UART design and verification using UVM | M.E. coursework; later 8-N-1 TX/RX implementation. December 2026 UVM regression: 310 TX, 304 valid RX and one framing-error test; separate RTL corner regression passed 768 RX frames. |
 | [UART Rockers group project](https://github.com/UART-Rockers/UART-Design-and-Verification) | Separate collaborative learning project on UART design and verification; not the M.E. coursework repository. |
 | [Physical design with OpenLANE](https://github.com/Lakshana3/Advanced-Physical-Design-using-OpenLANE-Sky130) | Custom inverter cell from Magic layout to LEF, integrated into an RTL-to-GDSII flow (VSD workshop) |
 | [RTL design in Verilog (SKY130)](https://github.com/Lakshana3/RTL-Design-using-Verilog-with-SKY130-Technology) | Synthesis, GLS and optimisation labs (VSD workshop) |
+
+All three December 2026 UVM regressions passed with 100% of defined functional covergroups (seed 42), not code coverage or exhaustive proof.
 
 ## Tools
 
