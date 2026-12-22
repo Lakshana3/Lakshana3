@@ -23,7 +23,7 @@ I design transistor-level circuits from hand analysis first, then check selected
 | Project | What it shows | Tools |
 |---|---|---|
 | **CS amplifier load study** | Resistive, diode-connected and current-mirror loads in Level 1 and TSMC 180 nm BSIM3: gain, bandwidth, GBW, output swing and THD, using hand analysis and LTspice comparisons; Level 1 AC cross-checked in ngspice (19 December 2026) | LTspice, BSIM3 |
-| [**Bandgap voltage reference (SKY130)**](https://github.com/Lakshana3/BGR-design-using-Sky130) | In progress: planned BJT bandgap with PTAT/CTAT branches, self-biased current mirror and startup; original simulations and layout pending | ngspice, Magic, Netgen |
+| [**Bandgap voltage reference (SKY130)**](https://github.com/Lakshana3/BGR-design-using-Sky130) | In progress: planned BJT bandgap with PTAT/CTAT branches, self-biased current mirror and startup circuit, with temperature, supply and corner results; layout pending | ngspice, Magic, Netgen |
 | [**Direct-conversion RF transceiver spec**](https://github.com/Lakshana3/vsdRFtxRx) | Block-level spec and receive link budget for a 20 MHz LTE signal at 2.4 GHz | System-level analysis |
 
 ## Digital design, verification and implementation
