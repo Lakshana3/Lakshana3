@@ -16,7 +16,7 @@ My main interest is analog IC design. I work through circuit biasing and small-s
 
 - [Sparse CNN accelerator — M.E. final-year project (2025)](https://github.com/Lakshana3/Sparse-CNN-Accelerator): sparsity-aware Radix-4 Booth MAC RTL, Icarus Verilog testbench and representative single-block OpenLane2/SKY130 physical implementation.
 - **FPGA CNN accelerator (2025):** iterated Booth encoder, activation selector and pipelined MAC RTL in Vivado, with sparse/dense and signed-data test cases.
-- **APB, FIFO and UART (2024 M.E. coursework):** SystemVerilog/UVM stimulus, checking and functional coverage. Later educational implementations were verified in December 2026.
+- **APB, FIFO and UART (2024 M.E. second-semester UVM coursework):** APB4 register-bank verification (wait states, byte strobes and error responses), parameterized synchronous FIFO verification (ordering and boundary cases), and independent 8-N-1 UART TX/RX verification (timing and framing-error recovery). Revalidation regressions achieved 100% of defined functional coverage bins with zero UVM errors or fatals.
 - [RISC-V MYTH workshop](https://github.com/Lakshana3/RISC-V-MYTH-Workshop-Portfolio): TL-Verilog calculator and pipelined RISC-V coursework.
 
 ## Other engineering projects
