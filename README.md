@@ -15,14 +15,14 @@ My main interest is analog IC design. I work through circuit biasing and small-s
 ## RTL, FPGA and verification
 
 - [Sparse CNN accelerator — M.E. final-year project (2025)](https://github.com/Lakshana3/Sparse-CNN-Accelerator): sparsity-aware Radix-4 Booth MAC RTL, Icarus Verilog testbench and representative single-block OpenLane2/SKY130 physical implementation.
-- **FPGA CNN accelerator (2025):** iterated Booth encoder, activation selector and pipelined MAC RTL in Vivado, with sparse/dense and signed-data test cases.
-- **APB, FIFO and UART (2024 M.E. second-semester UVM coursework):** APB4 register-bank verification (wait states, byte strobes and error responses), parameterized synchronous FIFO verification (ordering and boundary cases), and independent 8-N-1 UART TX/RX verification (timing and framing-error recovery). Revalidation regressions achieved 100% of defined functional coverage bins with zero UVM errors or fatals.
+- [FPGA CNN accelerator (2025)](https://github.com/Lakshana3/VLSI-RTL-UVM-Portfolio/tree/main/FPGA-CNN-Accelerator): iterated Booth encoder, activation selector and pipelined MAC RTL in Vivado, with a 10 ns target constraint; 33,024 comparisons passed in the corrected RTL reference regression. Updated Vivado implementation metrics remain pending.
+- [APB](https://github.com/Lakshana3/VLSI-RTL-UVM-Portfolio/tree/main/APB-UVM-Verification), [FIFO](https://github.com/Lakshana3/VLSI-RTL-UVM-Portfolio/tree/main/FIFO-Design-and-UVM-Verification) and [UART](https://github.com/Lakshana3/VLSI-RTL-UVM-Portfolio/tree/main/UART-Design-and-UVM-Verification) (2024 M.E. second-semester UVM coursework): APB4 register-bank verification (wait states, byte strobes and error responses), parameterized synchronous FIFO verification (ordering and boundary cases), and independent 8-N-1 UART TX/RX verification (timing and framing-error recovery). Revalidation regressions achieved 100% of defined functional coverage bins with zero UVM errors or fatals.
 - [RISC-V MYTH workshop](https://github.com/Lakshana3/RISC-V-MYTH-Workshop-Portfolio): TL-Verilog calculator and pipelined RISC-V coursework.
 
 ## Other engineering projects
 
 - [Tcl VLSI automation](https://github.com/Lakshana3/tcl-scripting-vlsi-automation) — CSV-driven Yosys and OpenTimer inputs.
-- [OpenLANE physical design](https://github.com/Lakshana3/Advanced-Physical-Design-using-OpenLANE-Sky130) — VSD workshop; custom inverter layout and RTL-to-GDSII flow.
+- [OpenLANE physical design](https://github.com/Lakshana3/Advanced-Physical-Design-using-OpenLANE-Sky130) — VSD workshop (16–20 October 2020); custom inverter layout and RTL-to-GDSII flow.
 - [Verilog and SKY130](https://github.com/Lakshana3/RTL-Design-using-Verilog-with-SKY130-Technology) — synthesis and gate-level simulation labs.
 - [Semiconductor packaging](https://github.com/Lakshana3/Semiconductor_Packaging) — ANSYS Icepak flip-chip BGA thermal study.
 - [UART Rockers](https://github.com/UART-Rockers/UART-Design-and-Verification) — separate group learning project.
